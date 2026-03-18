@@ -1,7 +1,0 @@
--Créer un raccourci pour lancer l'app
-
-- faire en sorte qu'elle reste ouverte en fond et s'affiche avec un raccourci n'import où sur mon PC
-
-- Voir si c'est possible de télécharger les applications (réseaux sociaux) lors du téléchargement de l'app
-
-- faire en sorte de bloquer la taille de la fenètre

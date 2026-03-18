@@ -1,8 +1,50 @@
 {
-    "WhatsApp" : "../ressources/WhatsApp.lnk",
-    "Insta" : "../ressources/Instagram.lnk",
-    "Calculette" : "../ressources/Calculette.lnk",
-    "ChatGPT" : "../ressources/ChatGPT.lnk",
-    "Discord" : "../ressources/Discord.lnk",
-    "Moodle" : "../ressources/Moodle.lnk"
+    "WhatsApp": [
+        "https://web.whatsapp.com",
+        0
+    ],
+    "Insta": [
+        "https://www.instagram.com",
+        1
+    ],
+    "Calculette": [
+        "https://www.numworks.com/fr/simulateur/",
+        1
+    ],
+    "ChatGPT": [
+        "https://chatgpt.com/",
+        0
+    ],
+    "Discord": [
+        "https://discord.com/app",
+        0
+    ],
+    "Moodle": [
+        "https://moodle.insa-lyon.fr",
+        1
+    ],
+    "Youtube": [
+        "https://www.youtube.com",
+        0
+    ],
+    "Insa-utils": [
+        "https://insa-utils.fr",
+        1
+    ],
+    "MDE_Insa": [
+        "https://mondossierweb.insa-lyon.fr",
+        1
+    ],
+    "MSE": [
+        "https://messervices.etudiant.gouv.fr",
+        1
+    ],
+    "Twitch": [
+        "https://www.twitch.tv",
+        0
+    ],
+    "X (Twitter)": [
+        "https://x.com",
+        0
+    ]
 }
